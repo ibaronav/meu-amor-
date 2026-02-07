@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title> voce sempre sera especial 💜❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #5b2b82, #b11226);
+      color: #fff;
+      text-align: center;
+    }
+
+    header {
+      padding: 60px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 40px 20px;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    .message {
+      max-width: 700px;
+      margin: auto;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    footer {
+      padding: 30px 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    .heart {
+      font-size: 2rem;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      .message {
+        font-size: 1.05rem;
+        padding: 22px;
+      }
+
+      .gallery {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery img {
+        border-radius: 16px;
+      }
+
+      #loveBtn {
+        font-size: 1rem;
+        padding: 16px 26px;
+      }
+
+      #heart {
+        font-size: 2.6rem;
+      }
+    }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>fiz para a garota mais especial do mundo.💜❤️</h1>
+    <p>Para a pessoa mais especial do meu mundo: <strong>Giovanna</strong></p>
+    <div class="heart">💜❤️</div>
+  </header>
+
+  <section>
+    <div class="message">
+      <p>
+        Giovanna,
+        amar você é sentir tudo ao mesmo tempo.
+        paz, bagunça, é sentir calma, é sentir fogo.
+      </p>
+      <p>
+        Desde <strong>24 de dezembro</strong>, tudo ganhou mais sentido.
+        Você mudou meu jeito de ver o mundo, de enxergar a energia do amor novamente
+        e deu significado a meus sentimentos que nem eu entendia.
+      </p>
+      <p>
+        Se eu tivesse que te escolher mil vezes,
+        eu escolheria você em todas.
+      </p>
+      <p>
+        Meu amor é teu — inteiro, real e eterno. 💜❤️<br><br>
+        <em>Com amor, Daniel</em>
+      </p>
+      <button onclick="loveHeart()" id="loveBtn" style="margin-top:25px;padding:18px 34px;border:none;border-radius:50px;background:linear-gradient(135deg,#b11226,#5b2b82);color:white;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 20px rgba(0,0,0,0.4);">
+        💖 Clique se me ama 💖
+      </button>
+      <div id="heart" style="font-size:3rem;margin-top:15px;display:none;animation:pulse 1s infinite;">❤️</div>
+      <script>
+        function loveHeart() {
+          const heart = document.getElementById('heart');
+          heart.style.display = 'block';
+          heart.innerHTML = '❤️ Sim, eu te amo, Daniel ❤️';
+        }
+      </script>
+    </div>
+  </section>
+
+  <section>
+    <h2>Nossos Momentos ✨</h2>
+    <div class="gallery">
+      <!-- Coloque as fotos na pasta "images" e ajuste os nomes -->
+      <img src="jpg 1" alt="Nós dois" 
+      <img src="jpg 2" alt="Amor e alegria" 
+      <img src="jpg 3" alt="Amor" 
+      <img src="jpg 4" alt="Sorrisos" 
+      <img src="jpg 5" alt="Para sempre"
+    </div>
+  </section>
+
+  <footer class="farewell">
+    <p class="farewell-text">💜 Esse amor é só nosso — hoje, amanhã e sempre 💜</p>
+    <p class="farewell-sign">Feito com amor — <strong>Daniel &amp; Giovanna 💞</strong></p>
+  </footer>
+
+  <style>
+    .farewell {
+      padding: 40px 20px 60px;
+      animation: fadeUp 2s ease forwards;
+    }
+
+    .farewell-text {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+      opacity: 0;
+      animation: glowIn 2.5s ease forwards;
+      animation-delay: 0.5s;
+    }
+
+    .farewell-sign {
+      font-size: 0.95rem;
+      opacity: 0;
+      animation: fadeIn 2s ease forwards;
+      animation-delay: 1.5s;
+    }
+
+    @keyframes fadeUp {
+      from { transform: translateY(20px); }
+      to { transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 0.9; }
+    }
+
+    @keyframes glowIn {
+      0% { opacity: 0; text-shadow: none; }
+      50% { opacity: 1; text-shadow: 0 0 10px rgba(255,255,255,0.4); }
+      100% { opacity: 1; text-shadow: 0 0 6px rgba(255,255,255,0.25); }
+    }
+  </style>
+
+  <!-- Música opcional (começa em silêncio) -->
+  <audio id="bgMusic" loop>
+    <source src="music/musica-romantica.mp3" type="audio/mpeg">
+  </audio>
+
+  <button onclick="toggleMusic()" style="position:fixed;bottom:20px;right:20px;padding:12px 18px;border:none;border-radius:30px;background:rgba(0,0,0,0.5);color:white;font-size:0.9rem;cursor:pointer;backdrop-filter:blur(6px);">
+    🎵 Música
+  </button>
+
+  <script>
+    const music = document.getElementById('bgMusic');
+    let playing = false;
+
+    function toggleMusic() {
+      if (!playing) {
+        music.volume = 0.3;
+        music.play();
+        playing = true;
+      } else {
+        music.pause();
+        playing = false;
+      }
+    }
+  </script>
+</body>
+</html>
